@@ -19,9 +19,9 @@
   --accent-primary-hover: #4338ca;
   --accent-secondary: #0284c7; /* Sky 600 */
   --accent-gradient: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #0284c7 100%);
-  --accent-enopy: #b5533e; /* Enopy brand coral, darkened for text contrast */
-  --accent-enopy-soft: #fbf1ee;
-  --accent-enopy-glow: rgba(217, 130, 111, 0.18);
+  --accent-snapfol: #b5533e; /* SnapFolio brand coral, darkened for text contrast */
+  --accent-snapfol-soft: #fbf1ee;
+  --accent-snapfol-glow: rgba(217, 130, 111, 0.18);
   --accent-tactics: #059669; /* Emerald 600 */
   --accent-tactics-glow: rgba(5, 150, 105, 0.15);
 
@@ -430,9 +430,9 @@ img {
   margin-bottom: 16px;
 }
 
-.badge-enopy {
-  background: var(--accent-enopy-soft);
-  color: var(--accent-enopy);
+.badge-snapfol {
+  background: var(--accent-snapfol-soft);
+  color: var(--accent-snapfol);
   border: 1px solid rgba(181, 83, 62, 0.25);
 }
 
@@ -493,10 +493,10 @@ img {
 }
 
 /* ==========================================================================
-   Enopy Showcase & Gallery
+   SnapFolio Showcase & Gallery
    ========================================================================== */
 
-.enopy-banner {
+.snapfol-banner {
   width: 100%;
   border-radius: var(--radius-lg);
   overflow: hidden;
@@ -506,7 +506,7 @@ img {
   position: relative;
 }
 
-.enopy-banner img {
+.snapfol-banner img {
   width: 100%;
   height: auto;
   object-fit: cover;
@@ -548,8 +548,8 @@ img {
   box-shadow: var(--shadow-lg);
 }
 
-.enopy-theme .feature-card:hover::before {
-  background: var(--accent-enopy);
+.snapfol-theme .feature-card:hover::before {
+  background: var(--accent-snapfol);
 }
 
 .tactics-theme .feature-card:hover::before {
@@ -567,9 +567,9 @@ img {
   margin-bottom: 20px;
 }
 
-.icon-enopy {
+.icon-snapfol {
   background: rgba(234, 88, 12, 0.1);
-  color: var(--accent-enopy);
+  color: var(--accent-snapfol);
   border: 1px solid rgba(234, 88, 12, 0.2);
 }
 
@@ -595,7 +595,7 @@ img {
 }
 
 /* ==========================================================================
-   Enopy App Flow Simulation Component
+   SnapFolio App Flow Simulation Component
    ========================================================================== */
 
 .app-sim-container {
@@ -699,7 +699,7 @@ img {
 .step-dot.active {
   width: 28px;
   border-radius: 9999px;
-  background: var(--accent-enopy);
+  background: var(--accent-snapfol);
 }
 
 /* Flow Step Panel */
@@ -737,7 +737,7 @@ img {
 
 .flow-step-btn.active {
   background: #ffffff;
-  border-color: var(--accent-enopy);
+  border-color: var(--accent-snapfol);
   box-shadow: 0 4px 18px rgba(234, 88, 12, 0.12), var(--shadow-sm);
   transform: translateX(6px);
 }
@@ -752,7 +752,7 @@ img {
 }
 
 .flow-step-btn.active .flow-step-num {
-  color: var(--accent-enopy);
+  color: var(--accent-snapfol);
 }
 
 .flow-step-content {
@@ -779,7 +779,7 @@ img {
 }
 
 .flow-step-btn.active .flow-step-arrow {
-  color: var(--accent-enopy);
+  color: var(--accent-snapfol);
   transform: translateX(3px);
 }
 
@@ -804,7 +804,7 @@ img {
   padding: 4px 10px;
   border-radius: 9999px;
   background: rgba(234, 88, 12, 0.12);
-  color: var(--accent-enopy);
+  color: var(--accent-snapfol);
   font-family: var(--font-mono);
 }
 
@@ -1305,12 +1305,12 @@ img {
   transform: rotate(45deg);
 }
 
-.enopy-theme .achievements li::before {
-  background: var(--accent-enopy);
+.snapfol-theme .achievements li::before {
+  background: var(--accent-snapfol);
 }
 
-.enopy-theme .achievements-title {
-  color: var(--accent-enopy);
+.snapfol-theme .achievements-title {
+  color: var(--accent-snapfol);
 }
 
 .achievements strong {
@@ -1357,7 +1357,7 @@ img {
 }
 
 /* ==========================================================================
-   Enopy: service introduction
+   SnapFolio: service introduction
    ========================================================================== */
 
 .ep-hero {
@@ -1388,7 +1388,7 @@ img {
   margin-top: 18px;
   font-size: clamp(1.25rem, 2.2vw, 1.55rem);
   font-weight: 700;
-  color: var(--accent-enopy);
+  color: var(--accent-snapfol);
   word-break: keep-all;
 }
 
@@ -1474,7 +1474,7 @@ img {
   font-family: var(--font-mono);
   font-size: 0.8rem;
   font-weight: 800;
-  color: var(--accent-enopy);
+  color: var(--accent-snapfol);
   margin-bottom: 10px;
 }
 
@@ -1496,14 +1496,14 @@ img {
 }
 
 .ep-decision {
-  border-top: 3px solid var(--accent-enopy);
+  border-top: 3px solid var(--accent-snapfol);
 }
 
 .ep-name {
   display: flex;
   gap: 28px;
   align-items: flex-start;
-  background: var(--accent-enopy-soft);
+  background: var(--accent-snapfol-soft);
   border-radius: var(--radius-xl);
   padding: 36px;
 }
@@ -1569,7 +1569,7 @@ img {
   font-family: var(--font-mono);
   font-size: 0.8rem;
   font-weight: 800;
-  color: var(--accent-enopy);
+  color: var(--accent-snapfol);
 }
 
 .ep-feature h4 {
@@ -1591,14 +1591,14 @@ img {
   margin-top: 16px;
   padding: 14px 16px;
   border-radius: var(--radius-md);
-  background: var(--accent-enopy-soft);
+  background: var(--accent-snapfol-soft);
   font-size: 0.92rem !important;
 }
 
 .ep-feature-note strong {
   display: block;
   font-size: 0.78rem;
-  color: var(--accent-enopy);
+  color: var(--accent-snapfol);
   margin-bottom: 4px;
 }
 

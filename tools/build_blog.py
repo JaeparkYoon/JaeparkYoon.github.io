@@ -437,7 +437,7 @@ POST_TEMPLATE = """<!DOCTYPE html>
       <nav>
         <ul class="nav-links" id="navLinks">
           <li><a href="../#career" class="nav-link">경력</a></li>
-          <li><a href="../#enopy" class="nav-link">사이드 프로젝트</a></li>
+          <li><a href="../#snapfol" class="nav-link">사이드 프로젝트</a></li>
           <li><a href="../#writing" class="nav-link active">기술 블로그</a></li>
           <li><a href="../#contact" class="nav-link">연락처</a></li>
         </ul>
@@ -480,7 +480,7 @@ POST_TEMPLATE = """<!DOCTYPE html>
       <div class="footer-links">
         <a href="https://github.com/JaeparkYoon" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="../#career">경력</a>
-        <a href="../#enopy">사이드 프로젝트</a>
+        <a href="../#snapfol">사이드 프로젝트</a>
         <a href="../#writing">기술 블로그</a>
         <a href="mailto:jpyoon1122@gmail.com">Email</a>
       </div>
