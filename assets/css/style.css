@@ -1400,29 +1400,30 @@ img {
   word-break: keep-all;
 }
 
+/* 스토어 배지: Apple·Google 공식 배지 원본을 그대로 쓴다(색·모양·애니메이션 변경 금지).
+   두 배지 높이를 같게(Google 배지는 다른 배지보다 작으면 안 됨), 간격은 배지 높이의 1/4 이상. */
 .ep-store-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  align-items: center;
+  gap: 12px;
   margin-top: 26px;
 }
 
 .ep-store-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 11px 18px;
-  border-radius: 9999px;
-  background: var(--text-primary);
-  color: #fff;
-  font-size: 0.92rem;
-  font-weight: 700;
-  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+  display: inline-block;
+  line-height: 0;
 }
 
-.ep-store-btn:hover {
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-md);
+.ep-store-btn img {
+  display: block;
+  height: 44px;
+  width: auto;
+}
+
+.ep-store-btn:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 3px;
 }
 
 .ep-hero-visual {

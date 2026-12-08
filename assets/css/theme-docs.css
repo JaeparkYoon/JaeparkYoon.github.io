@@ -33,8 +33,6 @@ body { background: #ffffff; background-image: none; line-height: 1.75; word-brea
 /* 사이드 프로젝트: 브랜드 코랄 대신 회색 바탕 */
 .snapfol-theme { background: transparent; }
 .ep-hero-tagline { color: var(--text-primary); }
-.ep-store-btn { border-radius: var(--radius-md); background: var(--accent-primary); }
-.ep-store-btn:hover { background: var(--accent-primary-hover); transform: none; box-shadow: none; }
 .ep-name, .ep-feature-note { background: var(--bg-tertiary); border: 1px solid var(--border-subtle); }
 .ep-feature-note { border-left: 3px solid var(--border-hover); border-radius: 0 var(--radius-md) var(--radius-md) 0; }
 .ep-feature-step, .ep-problem-num { color: var(--text-muted); }
