@@ -13,9 +13,17 @@
 | 탭 | 내용 |
 | --- | --- |
 | 경력 | 이스트에이드(구 줌인터넷) · 에듀윌 · 이우솔루션 — 총 6년 3개월 |
-| 사이드 프로젝트 | 스냅폴(SnapFolio) 서비스 소개 — 만든 이유, 이름의 의미, 핵심 화면 6개와 기획 포인트, 기획하며 내린 결정 |
+| 사이드 프로젝트 | 스냅폴(SnapFolio) 소개 — 앱 화면 9개를 흐름 순서로 보여 주는 HTML 시안 |
 | 기술 블로그 | Medium에서 옮겨 온 글 8편 (`blog/`) |
 | 연락처 | GitHub · Email |
+
+## 스냅폴 화면 시안
+
+`index.html`의 화면 시안은 SnapFolio 저장소의 스토어 템플릿(`design/store/templates/play-screenshot.html`)과 `tools/snapfol-flow.jsx`로 만든 정적 HTML입니다. 앱 화면이 바뀌면 템플릿을 고친 뒤 다시 만듭니다(SnapFolio 저장소가 옆 폴더에 있어야 하고 Google Chrome이 필요합니다).
+
+```bash
+python3 tools/build_snapfol_flow.py
+```
 
 ## 기술 블로그
 

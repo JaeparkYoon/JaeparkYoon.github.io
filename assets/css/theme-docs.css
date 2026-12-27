@@ -24,7 +24,7 @@ body { background: #ffffff; background-image: none; line-height: 1.75; word-brea
   color: var(--text-muted) !important; letter-spacing: .1em; }
 
 /* 카드: 그림자·떠오름 없이 얇은 테두리 */
-.timeline-card:hover, .writing-card:hover, .ep-decision:hover, .ep-problem-card:hover { transform: none; box-shadow: none; border-color: var(--border-hover); }
+.timeline-card:hover, .writing-card:hover { transform: none; box-shadow: none; border-color: var(--border-hover); }
 .career-duration { background: none; border: 0; padding: 0; color: var(--text-muted); }
 .career-bullets li::before { background: #9aa0a6; }
 .career-bullets a { color: var(--accent-primary); border-bottom: 0; }
@@ -33,9 +33,6 @@ body { background: #ffffff; background-image: none; line-height: 1.75; word-brea
 /* 사이드 프로젝트: 브랜드 코랄 대신 회색 바탕 */
 .snapfol-theme { background: transparent; }
 .ep-hero-tagline { color: var(--text-primary); }
-.ep-name, .ep-feature-note { background: var(--bg-tertiary); border: 1px solid var(--border-subtle); }
-.ep-feature-note { border-left: 3px solid var(--border-hover); border-radius: 0 var(--radius-md) var(--radius-md) 0; }
-.ep-feature-step, .ep-problem-num { color: var(--text-muted); }
 
 /* 기술 블로그: 제목이 링크 */
 .writing-title { color: var(--accent-primary); }
